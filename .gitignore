@@ -1,0 +1,16 @@
+# Model files (too large for git)
+functiongemma-merged/
+functiongemma-mobile-actions/
+functiongemma-litertlm/
+output/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Claude Code
+.claude/
